@@ -1,0 +1,127 @@
+/* General Font and Container Styling */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #fafafa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.post-container {
+  width: 100%;
+  max-width: 480px;
+  border: 1px solid #dbdbdb;
+  background-color: #fff;
+  border-radius: 8px;
+  margin: 20px;
+  overflow: hidden;
+}
+
+/* Header */
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.username-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.following-status {
+    font-size: 12px;
+    color: #8e8e8e;
+}
+
+.options-icon {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Post Image */
+.post-image-container {
+  width: 100%;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Action Icons */
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.action-icons-left,
+.action-icons-right {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.icon {
+  font-size: 24px;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.icon:hover {
+  color: #8e8e8e;
+}
+
+/* Likes */
+.post-likes {
+  padding: 0 16px;
+}
+
+.likes-count {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* Caption */
+.post-caption {
+  padding: 8px 16px 16px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.post-caption p {
+  margin: 0;
+}
+
+.post-caption .username {
+  margin-right: 8px;
+}
+
+.hashtags {
+  color: #00376b;
+  cursor: pointer;
+}
